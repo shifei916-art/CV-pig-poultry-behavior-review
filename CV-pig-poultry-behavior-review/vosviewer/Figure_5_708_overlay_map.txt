@@ -1,0 +1,21 @@
+id	label	x	y	cluster	weight<Occurrences>	score<Avg. pub. year>
+1	animal behavior	-0.8076	-0.3277	2	53	2020.434
+2	animal welfare	-0.2746	-0.3446	2	111	2021.3874
+3	artificial intelligence	-0.6882	-0.8687	2	19	2022.5789
+4	automation	0.0674	0.6174	1	25	2017.8
+5	behavior detection	1.474	-0.06	3	18	2022.3333
+6	broiler	-0.2819	0.0402	1	28	2021.1071
+7	computer vision	0.2782	-0.0474	3	171	2020.9591
+8	convolutional neural networks	0.8003	0.3855	3	43	2022.7674
+9	deep learning	0.6921	-0.1129	3	237	2023.0338
+10	feeding	-0.1546	0.3721	1	31	2020.0323
+11	image analysis	-0.6594	0.4645	1	73	2015.6712
+12	image processing	-0.6225	-0.1122	2	58	2018.1552
+13	image segmentation	0.3479	0.4271	1	47	2020.617
+14	machine learning	-0.3924	-0.5513	2	32	2023.1562
+15	monitoring	-0.5787	0.6369	1	15	2019.8667
+16	object detection	1.1126	-0.167	3	61	2022.5902
+17	pig	0.2187	-0.3545	2	100	2021.19
+18	poultry	-0.3756	0.4341	1	49	2021.1224
+19	precision livestock farming	0.4851	-0.5939	3	67	2022.8358
+20	video recording	-0.6409	0.1624	1	33	2018.8788
